@@ -26,7 +26,7 @@ recommendation; only the repo owner moves it to `Accepted`.
 | [0013](0013-fit-is-derived-not-stored.md) | Fit is derived against a target, not stored on the record | Accepted |
 | [0014](0014-the-reader-supplies-the-target.md) | The reader supplies the target | Accepted (control superseded by [0018](0018-the-target-selector-failed-measurement.md), 2026-08-19) |
 | [0015](0015-the-source-audit.md) | The source audit: what a source publishes is not what we extracted | Accepted |
-| [0016](0016-the-audit-is-the-product.md) | The source audit is the product; the shards are the demonstration | Accepted |
+| [0016](0016-the-audit-is-the-product.md) | The source audit is the product; the shards are the demonstration | Accepted; breadth fork resolved 2026-11-27 — freeze holds |
 | [0017](0017-the-kill-criterion-gets-a-clock.md) | The kill criterion gets a clock, and this is the only time it moves | Accepted; **executed** 2026-11-11 ([0025](0025-the-registry-trial-is-retired.md)) |
 | [0018](0018-the-target-selector-failed-measurement.md) | The reader-supplied target selector failed measurement, and is retired | Accepted |
 | [0019](0019-borrowing-cannot-answer-an-unpublished-cell.md) | Nearest-shard borrowing cannot answer an unpublished cell, and is declined | **Proposed** (2026-08-23) |
@@ -39,3 +39,4 @@ recommendation; only the repo owner moves it to `Accepted`.
 | [0026](0026-a-re-read-is-a-declared-property.md) | A re-read is a declared property, pinned to the artifact's hash | Accepted (2026-11-20) |
 | [0027](0027-a-floor-is-the-published-lower-bound.md) | A frequency floor is the published lower bound, band-matched to the org profile | Accepted (2026-11-20) |
 | [0028](0028-a-geometric-mean-is-its-own-basis.md) | A geometric mean is its own measurement basis | Accepted (2026-11-20) |
+| [0029](0029-the-project-gets-the-clock-it-gave-the-registry.md) | The project gets the clock it gave the registry | **Proposed** (2026-11-27) |

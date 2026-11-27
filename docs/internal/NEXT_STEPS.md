@@ -43,6 +43,37 @@ waiting on you.***
    **It is the only lever that could move an ADR-0012 metric off zero**, and everything shipped in
    the last two arcs exists to catch the readers it would send.
 
+2. 🔵 **DECIDE: does RiskShard get the clock it gave the registry?**
+   [ADR-0029](../adr/0029-the-project-gets-the-clock-it-gave-the-registry.md) is **Proposed**
+   (2026-11-27) and is the biggest open question on this list. Raised because the roadmap is
+   finished: M1, M2, M3b and M4 are closed, Track B is closed, and **the only two milestones left —
+   M3 and M5 — are the two this repo cannot execute.** ADR-0016 rejected "stop the project" on three
+   grounds; two are now resolved (the audit was finishable, and it is finished) and the third, that
+   the gap is worth filling, has never been tested.
+
+   **What it asks you to accept:** M5's three metrics unchanged, **meters built before the clock
+   starts**, one dated measurement at the first release on or after **2026-03-01**, outcomes
+   pre-decided (§4), one amendment only. Modelled on ADR-0017 with ADR-0022's lesson folded in.
+
+   **Three things to decide, and the first is thirty seconds of work:**
+   - **Read the explorer's GoatCounter.** It has been collecting since 2026-08-05 and **nobody has
+     ever read it.** It is the only reader-contact data this project has and it may answer §4 on its
+     own. I could not reach it — the dashboard needs your session and two browser attempts failed to
+     attach.
+   - **Does the #109 privacy clearance extend to `audit.html`?** Same tracker, same site, same
+     stated purpose, and the audit is the page that inherited the role #109 was written for. If no,
+     reader contact stays unmeasurable and §4's second branch is reached by default — which should
+     be a recorded choice, not a silence.
+   - **§6: the window needs outbound work or it measures nothing**, which is in tension with your
+     own empty-queue rule that forbids reaching for external engagement. The ADR does not amend your
+     rule; it records that **the clock is void if the rule holds for the whole quarter.**
+
+   ⚠️ **The sharp version, stated once:** this project applied a kill criterion to its sub-trial and
+   executed it faultlessly, and never applied one to itself. Zero adoption has been read as a
+   verdict on the artifact three times, including in ADR-0016's own shape diagnosis — and the
+   traffic says the artifact has never been in front of enough people to produce a verdict.
+   **Reader contact is unmeasured, not zero.**
+
 3. ✅ **DECIDED AND DONE 2026-11-25 — the mutation rule is adopted, narrow and tooled.**
    Raised 2026-11-22 on three guards in three days that read stronger than they were, with
    mutation finding all three and review finding none. The rule as adopted: *a test that reads a
@@ -742,6 +773,21 @@ saying the shard does not exist. Found by typing `de_industrial_ransomware` (the
 where `de_industrial_ransomware_midmarket` (the module id) was wanted. One objective per session;
 it is recorded rather than swept in.
 
+✅ **RESOLVED 2026-11-27, six days late — the freeze holds, and the lateness is the finding.**
+Recorded as an [ADR-0016 amendment](../adr/0016-the-audit-is-the-product.md), not a new decision:
+the fork pre-specified that *"if nothing arrives, that is itself the answer"*, and nothing arrived.
+Measured 2026-11-27, thirteen days after the post: all three M5 metrics zero, 0 external PRs of
+206, 0 issues or discussions from anyone but the owner, 12 repo page views from 7 uniques in the
+rolling window, 3 of them on the day of the post, LinkedIn absent from the referrers.
+**But the fork promised to decide against "what the post actually produced" and this repo cannot
+see that** — `audit.html` has no counter, the explorer's has never been read, no post's reach was
+ever recorded. The right answer by the wrong route, which is why
+[ADR-0029](../adr/0029-the-project-gets-the-clock-it-gave-the-registry.md) is on the owner's desk.
+⚠️ **It came due the day after the M3b lesson was written down and nothing caught it either** —
+second instance of one defect, watcher queued below.
+
+*The item as written is kept below, because the pre-commitment is the point.*
+
 📅 **Dated decision, 2026-11-21: the ADR-0016 breadth fork.** Item C was sent 2026-11-14 and is the
 first adoption lever pulled since both kill metrics measured zero. The fork — amend ADR-0016 to
 reopen shard breadth, or keep the freeze — is re-decided on that date **against what the post
@@ -1036,6 +1082,30 @@ also matched a `__pycache__` entry; it was wrong within the hour of being typed 
 here rather than edited away — and it happened inside the very item about guarding numbers.* The
 base rate when anyone has actually probed a guard is **3 for 3 toothless**, so this is likely to
 find real defects.
+
+**QUEUED 2026-11-27 — a watcher for dated decisions, which is now a 2-for-2 defect.** Two
+pre-commitments have fired with nobody reading them: **M3b**, eleven days (recorded 2026-11-22 as an
+ADR-0025 amendment), and the **ADR-0016 breadth fork**, six days (recorded 2026-11-27 above) —
+*which came due the day after the M3b lesson was written down.* The pattern is this file's own,
+one scope wider again: **six classes of fact here have an automated owner — restart point, README
+figures, release archives, generated reports, artifact fit, document guards — and dated decisions
+have none.** A rule with no reader at the moment it fires is not a pre-commitment, it is a note.
+
+Shape, not yet decided: a dated commitment gets a machine-readable date and a doctor check that
+reports `needs_review` once the date passes with nothing recorded against it. The commitments to
+cover are known and finite — ADR-0017 (fired), the breadth fork (fired), and
+[ADR-0029](../adr/0029-the-project-gets-the-clock-it-gave-the-registry.md)'s 2026-03-01 if accepted,
+which **would be the third dated commitment and would repeat the defect without this.** It clears
+ADR-0009 on a defect measured in our own data, twice, and AGENTS.md's bar for new machinery.
+⚠️ **Any guard it ships with is bound by the mutation rule** — and note which arm: a check that
+reads dates out of a document is the arm `mutation_probe.py` covers, so there is no excuse here.
+
+**QUEUED 2026-11-27 — put a counter on `audit.html`, pending ADR-0029 §2 and its open question 1.**
+One script tag, the same GoatCounter already on the explorer, extended to the page ADR-0016 made the
+product. **Blocked on the owner, not on work**: #109 cleared the tracker on 2026-08-05 with reasons,
+but extending it is still a public-surface change. The gap it closes is ten days wide and three and a
+half months old — #109 installed the counter on the explorer on 2026-08-05 *for the post-to-page
+funnel*, ADR-0016 moved the product to the audit on 2026-08-15, and the instrument never followed.
 
 **Withdrawn as publishing material 2026-10-22, both confession genre:** the front-door finding
 (#204) and the kill criterion firing. Both still happened and both are recorded; neither is a

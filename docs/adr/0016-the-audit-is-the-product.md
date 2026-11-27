@@ -208,3 +208,43 @@ barely overlap.**
 The tempting move is to classify the whole proposal as correctness on the strength of part 1, and
 it would not survive contact with part 1's own test. Recording the line here means a later
 extension has to argue for itself rather than inherit a clearance granted for a template bug.
+
+## Amendment — 2026-11-27: the breadth fork came due on 2026-11-21 and the freeze holds
+
+**No decision is taken here. A pre-committed one is recorded, six days late.**
+
+`docs/internal/NEXT_STEPS.md` set a dated fork on 2026-11-21: *amend this ADR to reopen shard
+breadth, or keep the freeze* — to be re-decided **against what the 2026-11-14 audit-complete post
+actually produced**, which was to be the first reader evidence this project had ever had to decide
+it on. It said in terms: *"A date, not a deferral: if nothing arrives, that is itself the answer
+and it gets recorded as one."*
+
+**Nothing arrived.** Measured 2026-11-27, thirteen days after the post: all three M5 metrics zero,
+0 external pull requests of 206, 0 issues or discussions from anyone but the owner, 4 stars, 0
+forks, and 12 repo page views from 7 uniques across the rolling 14-day window — 3 of them on the
+day of the post, with LinkedIn absent from the referrers entirely. Full table and its caveats in
+[ADR-0029](0029-the-project-gets-the-clock-it-gave-the-registry.md).
+
+**So part 2 stands: shard coverage stays frozen at 11.** There is no reader evidence to reopen
+breadth on, which is precisely the condition the fork pre-specified, and reopening breadth on an
+absence of evidence would be the move this ADR was written to stop.
+
+**What the fork got wrong, and it is worth more than the answer.** It promised to decide against
+"what the post actually produced" — and this repository **cannot see what the post produced.** The
+audit lives on Pages; the GitHub figures above cover `github.com` only; `audit.html` carries no
+counter; the explorer's counter has never been read; the post's reach was never recorded. So the
+zero that holds the freeze is an **uninstrumented** zero, and the fork was always going to be
+decided on a measurement it had no instrument for. **The freeze holding is the right answer reached
+by the wrong route**, and that is why ADR-0029 exists.
+
+⚠️ **This amendment is six days late, and that is the second instance of one defect.** M3b
+published "not started" for eleven days after its own pre-commitment retired it (recorded
+2026-11-22 as an amendment to ADR-0025). This fork came due **the day after** that lesson was
+written down, and nothing caught it either. Six classes of fact in this repo now have an automated
+owner — restart point, README figures, release archives, generated reports, artifact fit, document
+guards — and **dated decisions have none.** A watcher is queued in `NEXT_STEPS.md` as its own
+objective.
+
+**Open question 2 is no longer left to judgment.** *"Do the shards eventually retire entirely?"* is
+routed to [ADR-0029](0029-the-project-gets-the-clock-it-gave-the-registry.md) §4, which decides it
+on a dated measurement rather than on the day's mood.

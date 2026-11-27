@@ -277,16 +277,38 @@ Whether any of this is used, stated as numbers rather than impressions:
 - has anyone **disputed** a row?
 - has anyone **applied the standard** to a source we did not read?
 
-**All three read zero, re-measured 2026-11-11** (previously 2026-09-27; the reading did not
-change). None of them can be generated from this repository — a citation, a dispute and an outside
-application all happen elsewhere — so each carries the date it was last checked rather than the
-word *today*. Published either way.
+**All three read zero, re-measured 2026-11-27** (previously 2026-11-11 and 2026-09-27; the
+reading has never changed). None of them can be generated from this repository — a citation, a
+dispute and an outside application all happen elsewhere — so each carries the date it was last
+checked rather than the word *today*. Published either way.
 
-*What was checked on 2026-11-11, so the zero is a reading and not a shrug:* 4 stars, 0 forks,
-**0 external pull requests**, and **0 issues or discussions opened by anyone but the owner** (the
-two authoring handles, `raviaxo` and `salonso-r7`, are both his). **M5 is not closed by M4** — its
-three questions do not depend on the registry, and it remains the project's only honest adoption
-reading.
+*What was checked on 2026-11-27, so the zero is a reading and not a shrug:* 4 stars, 0 forks,
+0 watchers, **0 external pull requests of 206** (200 the owner's, 6 Dependabot), and **0 issues or
+discussions opened by anyone but the owner** (the two authoring handles, `raviaxo` and
+`salonso-r7`, are both his). **M5 is not closed by M4** — its three questions do not depend on the
+registry, and it remains the project's only honest adoption reading.
+
+**This is the first reading taken after a lever was pulled.** The audit-complete claim was
+published on 2026-11-14; thirteen days later nothing has moved. Added to the reading on 2026-11-27,
+from GitHub's rolling 14-day traffic window: **12 repo page views from 7 uniques**, of which **3
+views / 3 uniques on the day of the post**, referrers a Teams link-unfurl CDN (4/3) and
+`github.com` (3/2) — **LinkedIn absent entirely.** That window cannot be reconstructed later, so it
+is recorded with its date and will not be refreshed in place.
+
+⚠️ **The clone count in the same API is not adoption and must not be read as it.** It reports 747
+clones from 219 uniques, thirty times the unique viewers, and it tracks our own CI at roughly six
+clones per workflow run (27 runs → 162 clones on 2026-11-20; two days with no runs → 2 clones
+each). One chunk is unexplained — 42 clones on 2026-11-23 against zero runs — and is recorded as
+unexplained rather than attributed.
+
+🔴 **The deciding caveat: this zero is uninstrumented, and that is a defect rather than a result.**
+The figures above cover `github.com` only. **The audit lives on Pages and is not in them** —
+`audit.html` carries no counter, the explorer's counter has never once been read since it was
+installed on 2026-08-05, and no post's reach has ever been recorded. So M5's three zeros are
+consistent with *nobody read it* and with *it was read and ignored*, and this repository cannot
+tell those apart. [ADR-0029](adr/0029-the-project-gets-the-clock-it-gave-the-registry.md)
+(**Proposed**) puts meters before a dated measurement that can retire the project, on the model
+ADR-0017 used for the registry.
 
 ---
 
