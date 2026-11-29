@@ -287,6 +287,46 @@ rather than remembered. **What it deliberately does not pin is the head sha or t
 both are recorded with their measurement date, because the commit that writes the block changes
 the first and every honest advance changes the second.
 
+**ONE DECISION IS ON THE OWNER'S DESK AND IT IS THE BIGGEST ONE THIS PROJECT HAS, 2026-11-29.**
+[ADR-0029](../adr/0029-the-project-gets-the-clock-it-gave-the-registry.md) is **Proposed**: does
+RiskShard get the clock it gave the registry? Nothing is blocked on work — it is blocked on three
+answers, listed as *Action owed* item 2, and **the first of them is thirty seconds**: read the
+explorer's GoatCounter, which has been collecting since 2026-08-05 and which nobody has ever
+opened. The queue behind it is unchanged and now third in line: the mode post's figures, then the
+retro mutation audit.
+
+**What this session was, and it was not a build.** It opened as a strategy review — *where are we,
+what is strong, what is weak, where is this heading* — and the review turned up an overdue
+pre-commitment, so the session recorded it and wrote the decision it implied. Three findings carry
+forward:
+
+- **The roadmap is finished.** M1, M2, M3b, M4 closed; Track B closed; **the only two milestones
+  left, M3 and M5, are the two this repository cannot execute.** ADR-0016 rejected "stop the
+  project" on three grounds and two are now resolved — the audit was finishable by one person, and
+  it is finished. The third, that the gap is worth filling, has never been tested.
+- **The ADR-0016 breadth fork came due 2026-11-21 and nothing read it.** The freeze holds, because
+  the fork pre-specified that an absence of arrivals is itself the answer. **The answer is right and
+  the route was wrong:** it promised to decide against *what the post produced*, and this repo
+  cannot see what the post produced. Recorded as an amendment, six days late — the second instance
+  of one defect after M3b's eleven, and **it came due the day after the M3b lesson was written
+  down.** Dated decisions are the one fact class here with no automated owner; six others have one.
+  A watcher is queued.
+- **Reader contact is unmeasured, not zero, and that is the finding under all of it.** #109
+  installed a page counter on 2026-08-05 *for the post-to-page funnel*; ADR-0016 moved the product
+  from the explorer to the audit ten days later; **the instrument never followed.** So M5's three
+  zeros are consistent with *nobody read it* and with *read and ignored*, and nothing here can tell
+  them apart. Every prior reading of zero adoption — including ADR-0016's own shape diagnosis —
+  treated an uninstrumented zero as informative.
+
+*Method note worth keeping: the adoption reading nearly went in wrong in the flattering direction.*
+The traffic API reports 747 clones from 219 uniques against 7 unique viewers, and taken at face
+value that is the best news this project has ever had. It is our own CI at ~6 clones per workflow
+run. Checked against Actions run counts before it was written down, and recorded as not-adoption
+with one chunk left explicitly unexplained. **Two other figures were corrected before they landed**
+— a counter age asserted from memory, and a PR total capped by the query's own `--limit`.
+
+*The 2026-11-25 block is kept below as written.*
+
 **No active objective and no blocker, 2026-11-25.**
 [#222](https://github.com/raviaxo/RiskShard/pull/222) merged to `main`, green on 3.11/3.12/3.13,
 branch deleted. The queue below is the next session's: generate the mode post's figures, then the
@@ -2024,3 +2064,31 @@ shards are now source-backed. This is the Sunday post.
   and `test_no_withheld_name_appears_in_any_public_file` failed the suite on it. `docs/internal/`
   is internal by convention only — it is committed, so it is public. Review had just walked past
   it, on the day a rule was adopted on the evidence that review finds none of these.
+
+- 2026-11-27/29 — **A strategy review found an overdue pre-commitment, and the decision it implied
+  is now on the owner's desk.** Opened as *where are we, what is strong, what is weak* rather than
+  as a build. The [ADR-0016](../adr/0016-the-audit-is-the-product.md) breadth fork had come due on
+  2026-11-21 and nothing read it; **the freeze holds**, recorded as an amendment rather than a new
+  decision because the fork pre-specified its own answer. Six days late, second instance after
+  M3b's eleven, and it came due **the day after** the M3b lesson was written down — so a watcher
+  for dated decisions is queued, in a repo where six other classes of fact already have one.
+
+  **[ADR-0029](../adr/0029-the-project-gets-the-clock-it-gave-the-registry.md) is Proposed: the
+  project gets the clock it gave the registry.** M5's three metrics unchanged, **meters before the
+  clock**, one dated measurement at the first release on or after 2026-03-01, outcomes pre-decided,
+  one amendment only — ADR-0017's shape with ADR-0022's lesson folded in. Raised because the
+  roadmap is finished and the only two milestones left are the two this repo cannot execute.
+
+  **The finding that shaped it: reader contact is unmeasured, not zero.** M5 re-measured thirteen
+  days after the first lever this project ever pulled, and nothing had moved — but the figures
+  cover `github.com` only, the audit lives on Pages, `audit.html` carries no counter, and the
+  explorer's counter **has never once been read since 2026-08-05**. #109 installed it *for the
+  post-to-page funnel* and ADR-0016 moved the product ten days later; the instrument never
+  followed. Every prior reading of zero adoption, ADR-0016's own shape diagnosis included, treated
+  an uninstrumented zero as informative.
+
+  *The flattering number was caught before it was published, which is the method working:* the same
+  traffic API reports 747 clones from 219 uniques against 7 unique viewers, and it is our own CI at
+  ~6 clones per workflow run — verified against Actions run counts, recorded as not-adoption, one
+  chunk left explicitly unexplained. Two further figures were corrected pre-landing: a counter age
+  asserted from memory, and a PR total capped by the query's own `--limit`.
